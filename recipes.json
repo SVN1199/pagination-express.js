@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Spaghetti Carbonara",
+    "category": "Italian",
+    "time": 25,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 2,
+    "name": "Chicken Biryani",
+    "category": "Indian",
+    "time": 60,
+    "difficulty": "Medium"
+  },
+  {
+    "id": 3,
+    "name": "Beef Tacos",
+    "category": "Mexican",
+    "time": 20,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 4,
+    "name": "Margherita Pizza",
+    "category": "Italian",
+    "time": 30,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "name": "Vegetable Stir Fry",
+    "category": "Chinese",
+    "time": 15,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "name": "Butter Chicken",
+    "category": "Indian",
+    "time": 45,
+    "difficulty": "Medium"
+  },
+  {
+    "id": 7,
+    "name": "Caesar Salad",
+    "category": "American",
+    "time": 10,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 8,
+    "name": "Sushi Rolls",
+    "category": "Japanese",
+    "time": 50,
+    "difficulty": "Hard"
+  },
+  {
+    "id": 9,
+    "name": "Pancakes",
+    "category": "American",
+    "time": 15,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 10,
+    "name": "Ramen Noodles",
+    "category": "Japanese",
+    "time": 30,
+    "difficulty": "Medium"
+  },
+  {
+    "id": 11,
+    "name": "Fried Rice",
+    "category": "Chinese",
+    "time": 20,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 12,
+    "name": "Grilled Salmon",
+    "category": "Seafood",
+    "time": 25,
+    "difficulty": "Medium"
+  },
+  {
+    "id": 13,
+    "name": "Masala Dosa",
+    "category": "Indian",
+    "time": 35,
+    "difficulty": "Medium"
+  },
+  {
+    "id": 14,
+    "name": "Chocolate Brownies",
+    "category": "Dessert",
+    "time": 40,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 15,
+    "name": "Tomato Soup",
+    "category": "Soup",
+    "time": 20,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 16,
+    "name": "Falafel Wrap",
+    "category": "Middle Eastern",
+    "time": 25,
+    "difficulty": "Medium"
+  },
+  {
+    "id": 17,
+    "name": "Steak Sandwich",
+    "category": "American",
+    "time": 30,
+    "difficulty": "Medium"
+  },
+  {
+    "id": 18,
+    "name": "Pad Thai",
+    "category": "Thai",
+    "time": 30,
+    "difficulty": "Medium"
+  },
+  {
+    "id": 19,
+    "name": "Greek Salad",
+    "category": "Greek",
+    "time": 10,
+    "difficulty": "Easy"
+  },
+  {
+    "id": 20,
+    "name": "Apple Pie",
+    "category": "Dessert",
+    "time": 50,
+    "difficulty": "Medium"
+  }
+]
